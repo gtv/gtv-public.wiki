@@ -115,7 +115,8 @@ For example, you can include it in runtime as follows
 Templates contain all default html files which need to run the theme initially. You can change any of the file as per your theme standard. `module_js_files.html` and `module_css_files.html` are major html file which is used to include your theme related js and css files respectively.
 
 ## GTV Templates
-Major pages and their templates are mentioned below
+Major pages and their templates are mentioned below:
+
 1. Home page 
  - URL      :  `/#!/`
  - Template : `templates/home.html`
